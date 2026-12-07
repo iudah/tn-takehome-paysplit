@@ -22,7 +22,7 @@ partition breakdown, and split cash flow.
 ### Clone & sync
 
 ```bash
-git clone <repo-url>
+git clone [https://github.com/iudah/tn-takehome-paysplit](https://github.com/iudah/tn-takehome-paysplit)
 cd PaySplit
 ```
 
